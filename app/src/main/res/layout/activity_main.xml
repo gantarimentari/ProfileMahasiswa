@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:background="@drawable/gradien1">
+    <include
+        android:id="@+id/toolbar"
+        layout="@layout/layout_toolbar"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        />
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toBottomOf="@id/toolbar"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@+id/guideline2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                app:layout_constraintGuide_begin="206dp" />
+
+            <ImageView
+                android:id="@+id/imageView2"
+                android:layout_width="200dp"
+                android:layout_height="200dp"
+
+                android:background="@drawable/round_mask"
+                android:clipToOutline="true"
+                android:scaleType="centerCrop"
+                android:src="@drawable/profile"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.498"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:id="@+id/txt_nama"
+                android:text="@string/nama"
+                android:textSize="25sp"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                app:layout_constraintTop_toBottomOf="@id/imageView2"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                android:gravity="center"
+                android:padding="16dp"
+
+                />
+            <TextView
+
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:id="@+id/txt_nim"
+                android:text="@string/nim"
+                android:textSize="20sp"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                android:gravity="center"
+                app:layout_constraintTop_toBottomOf="@id/txt_nama"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                android:layout_marginLeft="8dp"
+                />
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="10dp"
+                app:cardCornerRadius="26dp"
+                app:cardElevation="10dp"
+                app:layout_constraintTop_toBottomOf="@id/txt_nim"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="16dp">
+
+                    <ImageView
+                        android:id="@+id/ic_address"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/location"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        android:layout_marginStart="15dp" />
+
+                    <TextView
+                        android:id="@+id/txt_asal"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:text="@string/asal"
+                        android:textColor="@android:color/black"
+                        android:textSize="20sp"
+                        android:layout_marginStart="8dp"
+                        app:layout_constraintTop_toTopOf="@id/ic_address"
+                        app:layout_constraintBottom_toBottomOf="@id/ic_address"
+                        app:layout_constraintStart_toEndOf="@id/ic_address"
+                        app:layout_constraintEnd_toEndOf="parent" />
+
+                    <ImageView
+                        android:id="@+id/ic_code"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/code"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/ic_address"
+                        android:layout_marginTop="20dp"
+                        android:layout_marginStart="15dp" />
+
+                    <TextView
+                        android:id="@+id/txt_prodi"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:text="@string/prodi"
+                        android:textColor="@android:color/black"
+                        android:textSize="20sp"
+                        android:layout_marginStart="8dp"
+                        app:layout_constraintTop_toTopOf="@id/ic_code"
+                        app:layout_constraintBottom_toBottomOf="@id/ic_code"
+                        app:layout_constraintStart_toEndOf="@id/ic_code"
+                        app:layout_constraintEnd_toEndOf="parent" />
+
+                    <ImageView
+                        android:id="@+id/ic_edu"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/school"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/ic_code"
+                        android:layout_marginTop="20dp"
+                        android:layout_marginStart="15dp" />
+
+                    <TextView
+                        android:id="@+id/txt_edu"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:text="@string/univ"
+                        android:textColor="@android:color/black"
+                        android:textSize="20sp"
+                        android:layout_marginStart="8dp"
+                        app:layout_constraintTop_toTopOf="@id/ic_edu"
+                        app:layout_constraintBottom_toBottomOf="@id/ic_edu"
+                        app:layout_constraintStart_toEndOf="@id/ic_edu"
+                        app:layout_constraintEnd_toEndOf="parent" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </androidx.cardview.widget.CardView>
+
+            <TextView
+                android:id="@+id/txt_akun"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/akun"
+                app:layout_constraintTop_toBottomOf="@id/card"
+                app:layout_constraintStart_toStartOf="@id/card"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:textSize="20sp"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                android:paddingTop="10dp"
+                android:layout_marginStart="15dp"
+
+                />
+            <androidx.cardview.widget.CardView
+                android:id="@+id/card_akun"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="10dp"
+                app:cardCornerRadius="20dp"
+                app:cardElevation="10dp"
+                app:layout_constraintTop_toBottomOf="@id/txt_akun"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="16dp">
+
+                    <ImageView
+                        android:id="@+id/ic_folder_code"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/folder_code"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        android:layout_marginStart="15dp" />
+
+                    <TextView
+                        android:id="@+id/txt_git"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:text="@string/git"
+                        android:textColor="@android:color/black"
+                        android:textSize="18sp"
+                        android:layout_marginStart="8dp"
+                        app:layout_constraintTop_toTopOf="@id/ic_folder_code"
+                        app:layout_constraintBottom_toBottomOf="@id/ic_folder_code"
+                        app:layout_constraintStart_toEndOf="@id/ic_folder_code"
+                        app:layout_constraintEnd_toEndOf="parent" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </androidx.cardview.widget.CardView>
+
+            <TextView
+                android:id="@+id/txt_hobby"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/hobby"
+                app:layout_constraintTop_toBottomOf="@id/card_akun"
+                app:layout_constraintStart_toStartOf="@id/card_akun"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:textSize="20sp"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                android:paddingTop="10dp"
+                android:layout_marginStart="15dp"
+
+                />
+            <androidx.cardview.widget.CardView
+                android:id="@+id/card_hobby"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="10dp"
+                app:cardCornerRadius="20dp"
+                app:cardElevation="10dp"
+                app:layout_constraintTop_toBottomOf="@id/txt_hobby"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="16dp">
+
+                    <ImageView
+                        android:id="@+id/ic_tv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/tv"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        android:layout_marginStart="1dp" />
+
+                    <TextView
+                        android:id="@+id/txt_hobbyDes"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:text="@string/watchMovie"
+                        android:textColor="@android:color/black"
+                        android:textSize="18sp"
+                        android:layout_marginStart="8dp"
+                        app:layout_constraintTop_toTopOf="@id/ic_tv"
+                        app:layout_constraintBottom_toBottomOf="@id/ic_tv"
+                        app:layout_constraintStart_toEndOf="@id/ic_tv"
+                        app:layout_constraintEnd_toEndOf="parent" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </androidx.cardview.widget.CardView>
+            <TextView
+                android:id="@+id/txt_quote"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/quote"
+                app:layout_constraintTop_toBottomOf="@id/card_hobby"
+                app:layout_constraintStart_toStartOf="@id/card_hobby"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:textSize="29sp"
+                android:textColor="@color/white"
+                android:textStyle="italic"
+                android:paddingTop="24dp"
+                android:paddingBottom="100dp"
+
+                android:gravity="center"
+
+                />
+
+
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </ScrollView>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

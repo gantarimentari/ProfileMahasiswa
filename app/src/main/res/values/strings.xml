@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Profile Mahasiswa</string>
+    <string name="nama">Larasati Ayu Gantari</string>
+    <string name="nim">24/545756/SV/25752</string>
+    <string name="asal">Yogyakarta, Indonesia</string>
+    <string name="univ">Universitas Gadjah Mada</string>
+    <string name="prodi">Teknologi Rekayasa Perangkat Lunak</string>
+    <string name="akun">Kunjungin Saya</string>
+    <string name="git">https://github.com/gantarimentari</string>
+    <string name="hobby">Hobby</string>
+    <string name="watchMovie">Watch Movies</string>
+    <string name="quote">\"Everything happens for a reason, even if we don’t see it now. One day, the pieces will fall into place and it will all make sense\"</string>
+
+</resources>
